@@ -1,0 +1,18 @@
+{
+  "command": "game:game-list",
+  "caller": "trae",
+  "logId": "20261126163227D105D2F21552F6DABD09",
+  "generatedAt": "2026-11-26T08:32:28.102Z",
+  "rowCount": 1,
+  "resultMeta": {
+    "returnedCount": 1,
+    "total": 1,
+    "page": 1,
+    "pageSize": 20,
+    "hasMore": false
+  },
+  "files": {
+    "csv": "/workspace/dymg-output/game-game-list-2026-11-26_16-32-28_096/data.csv",
+    "rawResponse": "/workspace/dymg-output/game-game-list-2026-11-26_16-32-28_096/raw_response.json"
+  }
+}
